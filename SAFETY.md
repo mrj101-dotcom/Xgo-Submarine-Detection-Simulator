@@ -1,4 +1,4 @@
-# Safety — Garland Submarine Detection Simulator
+# Safety — Xgo Submarine Detection Simulator
 
 This is a **non-operational training simulator**. It is not a detection
 system, and it must never be used as one.
